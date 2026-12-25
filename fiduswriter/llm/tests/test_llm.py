@@ -551,9 +551,19 @@ class LLMSeleniumTest(ChannelsLiveServerTestCase, SeleniumHelper):
         self.driver.find_element(By.ID, "preferences-btn").click()
         self.driver.find_element(By.CSS_SELECTOR, ".fw-avatar-card").click()
 
-        # Wait for the LLM settings panel injected by the plugin to render.
+        # The LLM settings panel is injected into the profile dialog's
+        # "Extensions" tab (rendered in a hidden tab panel initially).
+        ext_tab = WebDriverWait(self.driver, self.wait_time).until(
+            EC.presence_of_element_located(
+                (
+                    By.XPATH,
+                    '//a[@role="tab"][normalize-space()="Extensions"]',
+                )
+            )
+        )
+        self.driver.execute_script("arguments[0].click();", ext_tab)
         WebDriverWait(self.driver, self.wait_time).until(
-            EC.presence_of_element_located((By.ID, "llm-url"))
+            EC.element_to_be_clickable((By.ID, "llm-url"))
         )
 
         url = f"http://localhost:{self.server_port}/v1/chat/completions"
@@ -566,7 +576,12 @@ class LLMSeleniumTest(ChannelsLiveServerTestCase, SeleniumHelper):
             "mock-model"
         )
 
-        self.driver.find_element(By.ID, "submit-profile").click()
+        # Filling inputs marks the profile dirty and enables the submit button
+        # (which is re-rendered by refreshButtons).
+        submit_btn = WebDriverWait(self.driver, self.wait_time).until(
+            EC.element_to_be_clickable((By.ID, "submit-profile"))
+        )
+        submit_btn.click()
 
         # Wait for the save indicator to disappear.
         WebDriverWait(self.driver, self.wait_time).until(
