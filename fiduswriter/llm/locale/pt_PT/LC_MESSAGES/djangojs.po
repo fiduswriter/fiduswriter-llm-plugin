@@ -3,161 +3,156 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fidus Writer llm\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-23 08:19+0000\n"
+"POT-Creation-Date: 2026-12-19 06:51+0000\n"
 "Language: pt_PT\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: POEditor.com\n"
 
-#: llm/static/js/modules/llm/dialog.js:16
+#: assets/js/modules/llm/dialog.ts:16
 msgid "Improve text with LLM"
 msgstr "Melhore o texto com LLM"
 
-#: llm/static/js/modules/llm/dialog.js:24
+#: assets/js/modules/llm/dialog.ts:24
 msgid "Improve"
 msgstr "Melhorar"
 
-#: llm/static/js/modules/llm/dialog.js:114
+#: assets/js/modules/llm/dialog.ts:114
 msgid "Please enter instructions."
 msgstr "Por favor, insira as instruções."
 
-#: llm/static/js/modules/llm/dialog.js:137
+#: assets/js/modules/llm/dialog.ts:137
 msgid "Please enter a valid maximum length difference percentage."
 msgstr "Insira uma porcentagem válida de diferença de comprimento máximo."
 
-#: llm/static/js/modules/llm/dialog.js:165
+#: assets/js/modules/llm/dialog.ts:165
 msgid "Please enter a valid minimum word difference percentage."
 msgstr "Insira uma porcentagem mínima válida de diferença de palavras."
 
-#: llm/static/js/modules/llm/editor.js:29
+#: assets/js/modules/llm/editor.ts:29
 msgid "title"
 msgstr "título"
 
-#: llm/static/js/modules/llm/editor.js:30
+#: assets/js/modules/llm/editor.ts:30
 msgid "paragraph"
 msgstr "parágrafo"
 
-#: llm/static/js/modules/llm/editor.js:31
-#: llm/static/js/modules/llm/editor.js:32
-#: llm/static/js/modules/llm/editor.js:33
-#: llm/static/js/modules/llm/editor.js:34
-#: llm/static/js/modules/llm/editor.js:35
-#: llm/static/js/modules/llm/editor.js:36
+#: assets/js/modules/llm/editor.ts:31 assets/js/modules/llm/editor.ts:32
+#: assets/js/modules/llm/editor.ts:33 assets/js/modules/llm/editor.ts:34
+#: assets/js/modules/llm/editor.ts:35 assets/js/modules/llm/editor.ts:36
 msgid "heading"
 msgstr "cabeçalho"
 
-#: llm/static/js/modules/llm/editor.js:37
+#: assets/js/modules/llm/editor.ts:37
 msgid "figure caption"
 msgstr "legenda da figura"
 
-#: llm/static/js/modules/llm/editor.js:38
+#: assets/js/modules/llm/editor.ts:38
 msgid "table caption"
 msgstr "legenda da tabela"
 
-#: llm/static/js/modules/llm/editor.js:39
+#: assets/js/modules/llm/editor.ts:39
 msgid "code block"
 msgstr "bloco de código"
 
-#: llm/static/js/modules/llm/editor.js:117
+#: assets/js/modules/llm/editor.ts:117
 msgid "LLM text improvement"
 msgstr "Melhoria de texto LLM"
 
-#: llm/static/js/modules/llm/editor.js:124
+#: assets/js/modules/llm/editor.ts:124
 msgid "Improve entire text"
 msgstr "Melhorar todo o texto"
 
-#: llm/static/js/modules/llm/editor.js:127
+#: assets/js/modules/llm/editor.ts:127
 msgid "Send the entire text to an LLM for improvement."
 msgstr "Envie o texto completo para um LLM para aprimoramento."
 
-#: llm/static/js/modules/llm/editor.js:135
+#: assets/js/modules/llm/editor.ts:135
 msgid "Clear LLM proposals"
 msgstr "Propostas claras de LLM"
 
-#: llm/static/js/modules/llm/editor.js:138
+#: assets/js/modules/llm/editor.ts:138
 msgid "Remove any LLM change proposals from the document."
 msgstr "Remova quaisquer propostas de alteração do LLM do documento."
 
-#: llm/static/js/modules/llm/editor.js:146
+#: assets/js/modules/llm/editor.ts:146
 msgid "Highlight LLM additions"
 msgstr "Destaque as adições do LLM"
 
-#: llm/static/js/modules/llm/editor.js:149
+#: assets/js/modules/llm/editor.ts:149
 msgid "Highlight text that has been added by the LLM."
 msgstr "Destaque o texto que foi adicionado pelo LLM."
 
-#: llm/static/js/modules/llm/editor.js:168
+#: assets/js/modules/llm/editor.ts:168
 msgid "Improve with LLM"
 msgstr "Melhore com LLM"
 
-#: llm/static/js/modules/llm/editor.js:188
+#: assets/js/modules/llm/editor.ts:188
 msgid "No text found to improve."
 msgstr "Nenhum texto encontrado para melhorar."
 
-#: llm/static/js/modules/llm/editor.js:243
+#: assets/js/modules/llm/editor.ts:243
 msgid "unknown model"
 msgstr "modelo desconhecido"
 
-#: llm/static/js/modules/llm/editor.js:442
+#: assets/js/modules/llm/editor.ts:436
 msgid "Asking LLM for comments..."
 msgstr "Pedindo comentários ao LLM..."
 
-#: llm/static/js/modules/llm/editor.js:443
+#: assets/js/modules/llm/editor.ts:437
 msgid "Sending text to LLM..."
 msgstr "Enviando mensagem para LLM..."
 
-#: llm/static/js/modules/llm/editor.js:449
+#: assets/js/modules/llm/editor.ts:443
 msgid "Preparing..."
 msgstr "Preparando..."
 
-#: llm/static/js/modules/llm/editor.js:474
-#: llm/static/js/modules/llm/editor.js:499
-#: llm/static/js/modules/llm/editor.js:554
+#: assets/js/modules/llm/editor.ts:468 assets/js/modules/llm/editor.ts:493
+#: assets/js/modules/llm/editor.ts:550
 #, javascript-format
 msgid "Processing block %s of %s..."
 msgstr "Processando bloco %s de %s..."
 
-#: llm/static/js/modules/llm/editor.js:622
-#: llm/static/js/modules/llm/editor.js:1961
+#: assets/js/modules/llm/editor.ts:617 assets/js/modules/llm/editor.ts:1960
 msgid "Done"
 msgstr "Feito"
 
-#: llm/static/js/modules/llm/editor.js:627
+#: assets/js/modules/llm/editor.ts:622
 msgid "LLM comments added."
 msgstr "Comentários LLM adicionados."
 
-#: llm/static/js/modules/llm/editor.js:631
+#: assets/js/modules/llm/editor.ts:626
 msgid "LLM proposals created. Right-click a highlighted passage to review."
 msgstr ""
 "Propostas de LLM criadas. Clique com o botão direito em uma passagem "
 "destacada para revisar."
 
-#: llm/static/js/modules/llm/editor.js:633
+#: assets/js/modules/llm/editor.ts:628
 msgid "No LLM change proposals were necessary."
 msgstr "Nenhuma proposta de alteração do LLM foi necessária."
 
-#: llm/static/js/modules/llm/editor.js:634
+#: assets/js/modules/llm/editor.ts:629
 msgid "LLM improvement applied."
 msgstr "Melhoria LLM aplicada."
 
-#: llm/static/js/modules/llm/editor.js:639
+#: assets/js/modules/llm/editor.ts:634
 msgid "LLM improvement cancelled."
 msgstr "Melhoria do LLM cancelada."
 
-#: llm/static/js/modules/llm/editor.js:643
+#: assets/js/modules/llm/editor.ts:638
 msgid "Could not apply LLM improvement."
 msgstr "Não foi possível aplicar a melhoria do LLM."
 
-#: llm/static/js/modules/llm/editor.js:661
+#: assets/js/modules/llm/editor.ts:656
 msgid "text passage"
 msgstr "passagem de texto"
 
-#: llm/static/js/modules/llm/editor.js:666
+#: assets/js/modules/llm/editor.ts:661
 msgid "You are editing a"
 msgstr "Você está editando um"
 
-#: llm/static/js/modules/llm/editor.js:668
+#: assets/js/modules/llm/editor.ts:663
 msgid ""
 "Keep it as a heading: concise, preferably not a full sentence, and suitable "
 "as a section title."
@@ -165,12 +160,12 @@ msgstr ""
 "Mantenha-o como título: conciso, de preferência não uma frase completa e "
 "adequado como título de seção."
 
-#: llm/static/js/modules/llm/editor.js:671
+#: assets/js/modules/llm/editor.ts:666
 msgid "Keep it as a document title: concise and not a full sentence."
 msgstr ""
 "Mantenha-o como título do documento: conciso e não uma frase completa."
 
-#: llm/static/js/modules/llm/editor.js:674
+#: assets/js/modules/llm/editor.ts:669
 msgid ""
 "Only fix obvious typos or formatting issues in the code; do not change the "
 "logic."
@@ -178,19 +173,19 @@ msgstr ""
 "Corrija apenas erros de digitação óbvios ou problemas de formatação no "
 "código; não mude a lógica."
 
-#: llm/static/js/modules/llm/editor.js:677
+#: assets/js/modules/llm/editor.ts:672
 msgid "Context before this passage:"
 msgstr "Contexto antes desta passagem:"
 
-#: llm/static/js/modules/llm/editor.js:680
+#: assets/js/modules/llm/editor.ts:675
 msgid "Context after this passage:"
 msgstr "Contexto após esta passagem:"
 
-#: llm/static/js/modules/llm/editor.js:684
+#: assets/js/modules/llm/editor.ts:679
 msgid "The text contains placeholders such as"
 msgstr "O texto contém espaços reservados como"
 
-#: llm/static/js/modules/llm/editor.js:684
+#: assets/js/modules/llm/editor.ts:679
 msgid ""
 "representing non-text elements (citations, equations, cross-references). You"
 " MUST preserve these placeholders exactly and in the same order. Do not "
@@ -200,7 +195,7 @@ msgstr ""
 "cruzadas). Você DEVE preservar esses espaços reservados exatamente e na "
 "mesma ordem. Não os modifique. Melhore apenas o texto circundante."
 
-#: llm/static/js/modules/llm/editor.js:688
+#: assets/js/modules/llm/editor.ts:683
 msgid ""
 "The text also contains formatting markers such as "
 "[MARK:strong:0]...[/MARK:strong:0] for bold, [MARK:em:0]...[/MARK:em:0] for "
@@ -214,7 +209,7 @@ msgstr ""
 "[MARK:comment:0]...[/MARK:comment:0] para comentários. Você DEVE preservar "
 "esses marcadores exatamente. Não os modifique."
 
-#: llm/static/js/modules/llm/editor.js:697
+#: assets/js/modules/llm/editor.ts:692
 msgid ""
 "Do not rewrite the text. Instead, briefly explain what could be improved "
 "about it. Respond with one or more short comments, one per line."
@@ -222,7 +217,7 @@ msgstr ""
 "Não reescreva o texto. Em vez disso, explique brevemente o que poderia ser "
 "melhorado. Responda com um ou mais comentários curtos, um por linha."
 
-#: llm/static/js/modules/llm/editor.js:699
+#: assets/js/modules/llm/editor.ts:694
 #, javascript-format
 msgid ""
 "Translate every sentence to %s. Do not improve or rewrite the text in the "
@@ -231,7 +226,7 @@ msgstr ""
 "Traduza cada frase para %s. Não melhore ou reescreva o texto no idioma "
 "original."
 
-#: llm/static/js/modules/llm/editor.js:705
+#: assets/js/modules/llm/editor.ts:700
 msgid ""
 "Return ONLY one or more short comments, one per line. Do not include these "
 "instructions, the context, or any explanations. Do not rewrite the text."
@@ -239,7 +234,7 @@ msgstr ""
 "Retorne APENAS um ou mais comentários curtos, um por linha. Não inclua estas"
 " instruções, o contexto ou quaisquer explicações. Não reescreva o texto."
 
-#: llm/static/js/modules/llm/editor.js:711
+#: assets/js/modules/llm/editor.ts:706
 #, javascript-format
 msgid ""
 "Return ONLY the %s translation of the text below. Do not return any part of "
@@ -252,7 +247,7 @@ msgstr ""
 "instruções, o contexto ou quaisquer explicações. Não cite o texto. Preserve "
 "todos os espaços reservados exatamente."
 
-#: llm/static/js/modules/llm/editor.js:717
+#: assets/js/modules/llm/editor.ts:712
 msgid ""
 "Return ONLY the translation of the text below in the language requested "
 "above. Do not return any part of it in the original language or any other "
@@ -264,7 +259,7 @@ msgstr ""
 "Não inclua estas instruções, o contexto ou quaisquer explicações. Não cite o"
 " texto. Preserve todos os espaços reservados exatamente."
 
-#: llm/static/js/modules/llm/editor.js:722
+#: assets/js/modules/llm/editor.ts:717
 msgid ""
 "Return ONLY the improved version of the text below. If the text is already "
 "correct and needs no changes, return it exactly as provided. Do not include "
@@ -277,16 +272,15 @@ msgstr ""
 "em sua resposta. Não cite o texto. Preserve todos os espaços reservados "
 "exatamente."
 
-#: llm/static/js/modules/llm/editor.js:726
+#: assets/js/modules/llm/editor.ts:721
 msgid "TEXT TO IMPROVE:"
 msgstr "TEXTO PARA MELHORAR:"
 
-#: llm/static/js/modules/llm/editor.js:738
-#: llm/static/js/modules/llm/editor.js:1985
+#: assets/js/modules/llm/editor.ts:733 assets/js/modules/llm/editor.ts:1984
 msgid "LLM request failed."
 msgstr "Falha na solicitação de LLM."
 
-#: llm/static/js/modules/llm/editor.js:1497
+#: assets/js/modules/llm/editor.ts:1495
 msgid ""
 "The LLM returned an unexpected placeholder. Please try again with different "
 "instructions."
@@ -294,40 +288,39 @@ msgstr ""
 "O LLM retornou um espaço reservado inesperado. Tente novamente com "
 "instruções diferentes."
 
-#: llm/static/js/modules/llm/editor.js:1883
-#: llm/static/js/modules/llm/editor.js:1994
+#: assets/js/modules/llm/editor.ts:1882 assets/js/modules/llm/editor.ts:1993
 msgid "Comments are not available."
 msgstr "Comentários não estão disponíveis."
 
-#: llm/static/js/modules/llm/editor.js:1921
+#: assets/js/modules/llm/editor.ts:1920
 msgid "DOCUMENT:"
 msgstr "DOCUMENTO:"
 
-#: llm/static/js/modules/llm/editor.js:1930
+#: assets/js/modules/llm/editor.ts:1929
 msgid "FOOTNOTES:"
 msgstr "NOTAS DE RODAPÉ:"
 
-#: llm/static/js/modules/llm/editor.js:1938
+#: assets/js/modules/llm/editor.ts:1937
 msgid "BIBLIOGRAPHY:"
 msgstr "BIBLIOGRAFIA:"
 
-#: llm/static/js/modules/llm/editor.js:1946
+#: assets/js/modules/llm/editor.ts:1945
 msgid "Reading document..."
 msgstr "Lendo documento..."
 
-#: llm/static/js/modules/llm/editor.js:1949
+#: assets/js/modules/llm/editor.ts:1948
 msgid "Sending document to LLM..."
 msgstr "Enviando documento para LLM..."
 
-#: llm/static/js/modules/llm/editor.js:1956
+#: assets/js/modules/llm/editor.ts:1955
 msgid "Adding comment..."
 msgstr "Adicionando comentário..."
 
-#: llm/static/js/modules/llm/editor.js:1963
+#: assets/js/modules/llm/editor.ts:1962
 msgid "LLM document comment added."
 msgstr "Comentário do documento LLM adicionado."
 
-#: llm/static/js/modules/llm/editor.js:1967
+#: assets/js/modules/llm/editor.ts:1966
 msgid ""
 "You are reviewing an entire document. Provide a comment about the document "
 "as a whole."
@@ -335,7 +328,7 @@ msgstr ""
 "Você está revisando um documento inteiro. Forneça um comentário sobre o "
 "documento como um todo."
 
-#: llm/static/js/modules/llm/editor.js:1970
+#: assets/js/modules/llm/editor.ts:1969
 msgid ""
 "Return ONLY your comment about the entire document. Do not include these "
 "instructions, the context, or any explanations. Do not rewrite the text."
@@ -343,153 +336,152 @@ msgstr ""
 "Retorne SOMENTE seu comentário sobre todo o documento. Não inclua estas "
 "instruções, o contexto ou quaisquer explicações. Não reescreva o texto."
 
-#: llm/static/js/modules/llm/editor.js:1973
+#: assets/js/modules/llm/editor.ts:1972
 msgid "DOCUMENT TO REVIEW:"
 msgstr "DOCUMENTO PARA REVISÃO:"
 
-#: llm/static/js/modules/llm/profile.js:67
+#: assets/js/modules/llm/profile.ts:67
 msgid "Please enter an API URL."
 msgstr "Insira um URL da API."
 
-#: llm/static/js/modules/llm/profile.js:71
+#: assets/js/modules/llm/profile.ts:71
 msgid "Please enter an API key."
 msgstr "Insira uma chave de API."
 
-#: llm/static/js/modules/llm/profile.js:75
+#: assets/js/modules/llm/profile.ts:75
 msgid "Fetching models..."
 msgstr "Buscando modelos..."
 
-#: llm/static/js/modules/llm/profile.js:84
-#: llm/static/js/modules/llm/profile.js:102
+#: assets/js/modules/llm/profile.ts:84 assets/js/modules/llm/profile.ts:102
 msgid "Could not fetch models."
 msgstr "Não foi possível buscar modelos."
 
-#: llm/static/js/modules/llm/profile.js:89
+#: assets/js/modules/llm/profile.ts:89
 msgid "No models found."
 msgstr "Nenhum modelo encontrado."
 
-#: llm/static/js/modules/llm/profile.js:99
+#: assets/js/modules/llm/profile.ts:99
 msgid "Models loaded."
 msgstr "Modelos carregados."
 
-#: llm/static/js/modules/llm/profile.js:118
+#: assets/js/modules/llm/profile.ts:118
 msgid "Could not save LLM preferences"
 msgstr "Não foi possível salvar as preferências do LLM"
 
-#: llm/static/js/modules/llm/review_dialog.js:17
+#: assets/js/modules/llm/review_dialog.ts:17
 msgid "Review LLM proposal"
 msgstr "Revise a proposta de LLM"
 
-#: llm/static/js/modules/llm/review_dialog.js:25
+#: assets/js/modules/llm/review_dialog.ts:25
 msgid "Apply directly"
 msgstr "Inscreva-se diretamente"
 
-#: llm/static/js/modules/llm/review_dialog.js:30
+#: assets/js/modules/llm/review_dialog.ts:30
 msgid "Apply as tracked change"
 msgstr "Aplicar como alteração controlada"
 
-#: llm/static/js/modules/llm/review_dialog.js:35
+#: assets/js/modules/llm/review_dialog.ts:35
 msgid "Ignore"
 msgstr "Ignorar"
 
-#: llm/static/js/modules/llm/templates.js:4
+#: assets/js/modules/llm/templates.ts:4
 msgid "citation"
 msgstr "citação"
 
-#: llm/static/js/modules/llm/templates.js:5
+#: assets/js/modules/llm/templates.ts:5
 msgid "equation"
 msgstr "equação"
 
-#: llm/static/js/modules/llm/templates.js:6
+#: assets/js/modules/llm/templates.ts:6
 msgid "cross-reference"
 msgstr "referência cruzada"
 
-#: llm/static/js/modules/llm/templates.js:7
+#: assets/js/modules/llm/templates.ts:7
 msgid "footnote"
 msgstr "nota de rodapé"
 
-#: llm/static/js/modules/llm/templates.js:16
+#: assets/js/modules/llm/templates.ts:16
 msgid "non-text element"
 msgstr "elemento não textual"
 
-#: llm/static/js/modules/llm/templates.js:52
+#: assets/js/modules/llm/templates.ts:52
 msgid "Instructions"
 msgstr "Instruções"
 
-#: llm/static/js/modules/llm/templates.js:57
+#: assets/js/modules/llm/templates.ts:57
 msgid "e.g. Fix the grammar in this text"
 msgstr "por exemplo Corrija a gramática neste texto"
 
-#: llm/static/js/modules/llm/templates.js:62
+#: assets/js/modules/llm/templates.ts:62
 msgid "Output mode"
 msgstr "Modo de saída"
 
-#: llm/static/js/modules/llm/templates.js:70
+#: assets/js/modules/llm/templates.ts:70
 msgid "Review proposed changed before applying (right-click)"
 msgstr ""
 "Revise a alteração proposta antes de aplicar (clique com o botão direito)"
 
-#: llm/static/js/modules/llm/templates.js:74
+#: assets/js/modules/llm/templates.ts:74
 msgid "Apply proposals directly to the document"
 msgstr "Aplicar propostas diretamente no documento"
 
-#: llm/static/js/modules/llm/templates.js:78
+#: assets/js/modules/llm/templates.ts:78
 msgid "Apply proposals as tracked changes"
 msgstr "Aplicar propostas como alterações controladas"
 
-#: llm/static/js/modules/llm/templates.js:82
+#: assets/js/modules/llm/templates.ts:82
 msgid "Add LLM suggestions as comments on the text"
 msgstr "Adicione sugestões de LLM como comentários no texto"
 
-#: llm/static/js/modules/llm/templates.js:86
+#: assets/js/modules/llm/templates.ts:86
 msgid "Add a single comment on the entire document"
 msgstr "Adicione um único comentário em todo o documento"
 
-#: llm/static/js/modules/llm/templates.js:93
+#: assets/js/modules/llm/templates.ts:93
 msgid "Quality checks"
 msgstr "Verificações de qualidade"
 
-#: llm/static/js/modules/llm/templates.js:96
+#: assets/js/modules/llm/templates.ts:96
 msgid "LLM is expected to translate the text to another language"
 msgstr "Espera-se que o LLM traduza o texto para outro idioma"
 
-#: llm/static/js/modules/llm/templates.js:100
+#: assets/js/modules/llm/templates.ts:100
 msgid "Reject paragraphs/headings whose length differs by more than"
 msgstr "Rejeite parágrafos/títulos cujo comprimento difere em mais de"
 
-#: llm/static/js/modules/llm/templates.js:102
+#: assets/js/modules/llm/templates.ts:102
 msgid "from the original"
 msgstr "do original"
 
-#: llm/static/js/modules/llm/templates.js:106
+#: assets/js/modules/llm/templates.ts:106
 msgid "Require every paragraph/heading to be modified by the LLM"
 msgstr "Exigir que cada parágrafo/título seja modificado pelo LLM"
 
-#: llm/static/js/modules/llm/templates.js:110
+#: assets/js/modules/llm/templates.ts:110
 msgid "Reject paragraphs/headings where fewer than"
 msgstr "Rejeite parágrafos/títulos onde menos de"
 
-#: llm/static/js/modules/llm/templates.js:112
+#: assets/js/modules/llm/templates.ts:112
 msgid "of words differ from the original"
 msgstr "de palavras diferem do original"
 
-#: llm/static/js/modules/llm/templates.js:118
+#: assets/js/modules/llm/templates.ts:118
 msgid "Text to improve"
 msgstr "Texto para melhorar"
 
-#: llm/static/js/modules/llm/templates.js:134
+#: assets/js/modules/llm/templates.ts:134
 msgid "Original text"
 msgstr "Texto original"
 
-#: llm/static/js/modules/llm/templates.js:146
+#: assets/js/modules/llm/templates.ts:146
 msgid "Proposed text by"
 msgstr "Texto proposto por"
 
-#: llm/static/js/modules/llm/templates.js:160
+#: assets/js/modules/llm/templates.ts:160
 msgid "LLM settings"
 msgstr "Configurações de LLM"
 
-#: llm/static/js/modules/llm/templates.js:162
+#: assets/js/modules/llm/templates.ts:162
 msgid ""
 "Configure the API key, URL and model for your preferred LLM service. The URL"
 " should point to an OpenAI-compatible chat completions endpoint."
@@ -497,39 +489,39 @@ msgstr ""
 "Configure a chave de API, URL e modelo para seu serviço LLM preferido. A URL"
 " deve apontar para um endpoint de conclusão de chat compatível com OpenAI."
 
-#: llm/static/js/modules/llm/templates.js:164
+#: assets/js/modules/llm/templates.ts:164
 msgid "API URL"
 msgstr "URL da API"
 
-#: llm/static/js/modules/llm/templates.js:168
+#: assets/js/modules/llm/templates.ts:168
 msgid "API key"
 msgstr "Chave de API"
 
-#: llm/static/js/modules/llm/templates.js:169
+#: assets/js/modules/llm/templates.ts:169
 msgid "Using server-provided API key"
 msgstr "Usando chave de API fornecida pelo servidor"
 
-#: llm/static/js/modules/llm/templates.js:169
+#: assets/js/modules/llm/templates.ts:169
 msgid "Your API key"
 msgstr "Sua chave de API"
 
-#: llm/static/js/modules/llm/templates.js:170
+#: assets/js/modules/llm/templates.ts:170
 msgid "Leave empty to use the API key provided by the server operator."
 msgstr ""
 "Deixe em branco para usar a chave API fornecida pelo operador do servidor."
 
-#: llm/static/js/modules/llm/templates.js:174
+#: assets/js/modules/llm/templates.ts:174
 msgid "Fetch models"
 msgstr "Buscar modelos"
 
-#: llm/static/js/modules/llm/templates.js:179
+#: assets/js/modules/llm/templates.ts:179
 msgid "Model"
 msgstr "Modelo"
 
-#: llm/static/js/modules/llm/templates.js:181
+#: assets/js/modules/llm/templates.ts:181
 msgid "Fetch models first"
 msgstr "Buscar modelos primeiro"
 
-#: llm/static/js/modules/llm/templates.js:183
+#: assets/js/modules/llm/templates.ts:183
 msgid "Or enter model name manually"
 msgstr "Ou insira o nome do modelo manualmente"
